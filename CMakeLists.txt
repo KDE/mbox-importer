@@ -1,4 +1,4 @@
-set(PIM_VERSION "6.9.0")
+set(PIM_VERSION "6.9.1")
 cmake_minimum_required(VERSION 3.29)
 project(mbox-importer VERSION ${PIM_VERSION})
 
@@ -97,7 +97,7 @@ ecm_check_outbound_license(LICENSES GPL-2.0-only  FILES ${ALL_CLANG_FORMAT_SOURC
 
 # Do NOT add quote
 set(KDEPIM_DEV_VERSION)
-set(RELEASE_SERVICE_VERSION "26.12.0")
+set(RELEASE_SERVICE_VERSION "26.12.1")
 # add an extra space
 if(DEFINED KDEPIM_DEV_VERSION)
     set(KDEPIM_DEV_VERSION " ${KDEPIM_DEV_VERSION}")
