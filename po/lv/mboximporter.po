@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the mbox-importer package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: mbox-importer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-07 00:50+0000\n"
-"PO-Revision-Date: 2024-05-26 21:03+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -41,7 +42,7 @@ msgstr "„MBox“ importēšanas rīks"
 #: main.cpp:40
 #, kde-format
 msgid "Copyright © 2013-%1 MBoxImporter authors"
-msgstr "Autortiesības © 2013—%1 „MBoxImporter“ autori"
+msgstr "Autortiesības © 2013–%1 „MBoxImporter“ autori"
 
 #: main.cpp:41
 #, kde-format
@@ -57,7 +58,7 @@ msgstr "Uzturētājs"
 #: main.cpp:53
 #, kde-format
 msgid "URL of mbox to be imported"
-msgstr "URL adrese „mbox“ importēšanai"
+msgstr "Importējamās „mbox“ datnes URL"
 
 #: mboxmainwindow.cpp:26
 #, kde-format
@@ -79,7 +80,7 @@ msgstr "Importēšana ir pabeigta"
 #: ui/mboximportwidget.ui:20
 #, kde-format
 msgid "Please select the folder to import to:"
-msgstr "Atlasiet mapi, uz kuru importēt:"
+msgstr "Atlasiet mapi, kurā importēt:"
 
 #. i18n: ectx: property (text), widget (QPushButton, importMails)
 #: ui/mboximportwidget.ui:48
