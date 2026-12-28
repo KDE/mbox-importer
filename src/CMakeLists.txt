@@ -17,6 +17,17 @@ ki18n_wrap_ui(mboximporter_SRCS
 )
 
 add_executable(mboximporter ${mboximporter_SRCS})
+if(APPLE)
+    set_target_properties(
+        mboximporter
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "MBoxImporter"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.mboximporter"
+    )
+endif()
+
 if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
     set_target_properties(
         mboximporter
